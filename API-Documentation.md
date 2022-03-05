@@ -10,7 +10,7 @@
      * The controller receives the Establishment request body to create a new record using the 'ShouldBindJSON' method. We pass the pointer &establishment in order to bind the data into the Establishment struct defined in the previous step. It will also validate the response status and error (400 Bad Request).
 5. **Implement the GET endpoint to search establishment**
      * The controller receives a search index argument to extract the details using db.Where("arg=?").Find(&data_pointer). It searches the given establishment 'ID'.
-6. ** Implement the DELETE endpoint**
+6. **Implement the DELETE endpoint**
      * The controller gets the parameters of the path from the URL requested that uses ': id' in the path. The handler uses the Param("id") field of Gin context. The desired element is deleted and the client gets the response '204 No Content'.
 
 For GET requests we can put the URL in the browser and see the response but for the PUT we have used VSCode Extension called REST Client.

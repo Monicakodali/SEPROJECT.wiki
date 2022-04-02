@@ -2,12 +2,13 @@
 ***
 # Getting Started
 This document explains the backend infrastructure of the project. Using Gorm and SQLite3, we set up a database model to store key information to serve the frontend scripts. The database is constructed based on the Entity-Relation Model below.
-> > 
-***
+
 
 ![ ER Model](https://github.com/Monicakodali/SEPROJECT/blob/main/Sprints/Sprint3/ER_model.jpeg)
 
 ## Establishments
+
+This table contains a list of food courts and restaurants around the campus area.
 
 1. Create our Establishment data structure. Each field in the struct after its declaration is followed by a tag 'json:"xxx"' where 'xxx' is the column name in the table. The purpose is to let the API know the link between the JSON field and the field in the Establishment Struct also known as JSON Serialization of the API.
 2. Started with the creation of a router [gin.New()] and then we use GET method to register the route along with the request handler function followed by Run() in the end. 
@@ -23,6 +24,7 @@ This document explains the backend infrastructure of the project. Using Gorm and
 For GET requests we can put the URL in the browser and see the response but for the PUT we have used VSCode Extension called REST Client.
 
 ## Users
+This table contains credentials of all the users signed into the system.
 
 1. Create our User data structure. Similar to the Establishment structure, each field in the struct after its declaration is followed by a tag 'json:"xxx"' where 'xxx' is the column name in the table. The purpose is to let the API know the link between the JSON field and the field in the Establishment Struct also known as JSON Serialization of the API.
 2. The creation of router with gin.New() till its route registration and handler function request is common for all (Establishment, User, Reviews).
@@ -33,10 +35,7 @@ For GET requests we can put the URL in the browser and see the response but for 
      * The controller receives the User request body to create a new user data using the 'ShouldBindJSON' method. We pass the pointer &establishment in order to bind the data into the Establishment struct defined in the previous step. It will also validate the response status and error (400 Bad Request). In the handler function, we store the password field of User data in encrypted way. 
 
 ## Reviews
+This table handles list of reviews for all the establishments given by the user
 
 1. The Reviews API endpoints setup follow the same structure as user in terms of implementation except for a few functionalities. For example: for GET request, there are two functions. GET request to search reviews with id: Email of the user. This can give more than one objects. The second one would be GET request to search with id: Est_name of the establishment that can result in more than one object in the response as well. 
 
-***
-
-***
-> > 1. * `**__**`

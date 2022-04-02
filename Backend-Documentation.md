@@ -1,4 +1,11 @@
-# Documentation
+
+***
+# Getting Started
+This document explains the backend infrastructure of the project. Using Gorm and SQLite3, we set up a database model to store key information to serve the frontend scripts. The database is constructed based on the Entity-Relation Model below.
+> > 
+***
+
+![ ER Model](https://github.com/Monicakodali/SEPROJECT/blob/main/Sprints/Sprint3/ER_model.jpeg)
 
 ## Establishments
 
@@ -28,3 +35,8 @@ For GET requests we can put the URL in the browser and see the response but for 
 ## Reviews
 
 1. The Reviews API endpoints setup follow the same structure as user in terms of implementation except for a few functionalities. For example: for GET request, there are two functions. GET request to search reviews with id: Email of the user. This can give more than one objects. The second one would be GET request to search with id: Est_name of the establishment that can result in more than one object in the response as well. 
+
+***
+
+***
+> > 1. * `**__**`

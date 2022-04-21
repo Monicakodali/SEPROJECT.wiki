@@ -15,6 +15,12 @@ It serves as the sub table table for the UFDining parent table justifying the ER
 2. Started with the creation of a router [gin.New()] and then we use the GET method to register the route along with the request handler function followed by Run() in the end. 
 3. **Implement the GET endpoint to list/get all establishments**
      * The controller writes the response back to the client using c.JSON and returns the JSON message with all the fields that are used as API input response for Frontend. 
+
+
+<img width="1004" alt="Screenshot 2022-04-20 at 10 52 45 PM" src="https://user-images.githubusercontent.com/19653433/164363425-3583f0e6-82a2-44b0-ab7f-7e1b1c9221f8.png">
+
+
+
 4. **Implement the POST endpoint to create an establishment**
      * The controller receives the Establishment request body to create a new record using the 'ShouldBindJSON' method. We pass the pointer &establishment in order to bind the data into the Establishment struct defined in the previous step. It will also validate the response status and error (400 Bad Request).
 

@@ -11,6 +11,8 @@ As mentioned in the model above, there are three main entities in the infrastruc
 This table contains a list of food courts and restaurants around the campus area.
 It serves as the sub table table for the UFDining parent table justifying the ER depicted in the above model.
 
+<img width="1039" alt="Screenshot 2022-04-20 at 10 53 11 PM" src="https://user-images.githubusercontent.com/19653433/164363055-3816c298-5c38-45bb-b86b-f71577c8aef5.png">
+
 1. Create our Establishment data structure. Each field in the struct after its declaration is followed by a tag 'json:"xxx"' where 'xxx' is the column name in the table. The purpose is to let the API know the link between the JSON field and the field in the Establishment Struct also known as JSON Serialization of the API.
 2. Started with the creation of a router [gin.New()] and then we use the GET method to register the route along with the request handler function followed by Run() in the end. 
 3. **Implement the GET endpoint to list/get all establishments**

@@ -17,8 +17,7 @@ It serves as the sub table table for the UFDining parent table justifying the ER
      * The controller writes the response back to the client using c.JSON and returns the JSON message with all the fields that are used as API input response for Frontend. 
 
 
-<img width="1004" alt="Screenshot 2022-04-20 at 10 52 45 PM" src="https://user-images.githubusercontent.com/19653433/164363425-3583f0e6-82a2-44b0-ab7f-7e1b1c9221f8.png">
-
+https://user-images.githubusercontent.com/19653433/164877900-9250cbe3-f638-496d-b431-5514288bc88e.mov
 
 
 4. **Implement the POST endpoint to create an establishment**

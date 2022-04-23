@@ -17,8 +17,7 @@ It serves as the sub table table for the UFDining parent table justifying the ER
      * The controller writes the response back to the client using c.JSON and returns the JSON message with all the fields that are used as API input response for Frontend. 
 
 
-https://user-images.githubusercontent.com/19653433/164877900-9250cbe3-f638-496d-b431-5514288bc88e.mov
-
+https://user-images.githubusercontent.com/19653433/164877977-47b46ddb-123f-4c72-b2fc-184720eafb42.mp4
 
 4. **Implement the POST endpoint to create an establishment**
      * The controller receives the Establishment request body to create a new record using the 'ShouldBindJSON' method. We pass the pointer &establishment in order to bind the data into the Establishment struct defined in the previous step. It will also validate the response status and error (400 Bad Request).

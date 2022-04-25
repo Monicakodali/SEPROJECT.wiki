@@ -26,6 +26,9 @@ https://user-images.githubusercontent.com/19653433/164877977-47b46ddb-123f-4c72-
 
 <img width="1039" alt="Screenshot 2022-04-20 at 10 53 11 PM" src="https://user-images.githubusercontent.com/19653433/164363055-3816c298-5c38-45bb-b86b-f71577c8aef5.png">
 
+https://user-images.githubusercontent.com/19653433/165170121-607def0a-dfec-40b8-a064-d8361b14760d.mov
+
+
 5. **Implement the GET endpoint to search establishment**
      * The controller receives a search index argument to extract the details using db.Where("arg=?").Find(&data_pointer). It searches the given establishment 'ID'.
 

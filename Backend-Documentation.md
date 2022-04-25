@@ -61,6 +61,13 @@ https://user-images.githubusercontent.com/19653433/165171151-f7f6db3e-60d9-42b7-
 4. **Implement the POST endpoint to create a User**
      * The controller receives the User request body to create new user data using the 'ShouldBindJSON' method. We pass the pointer &establishment in order to bind the data into the Establishment struct defined in the previous step. It will also validate the response status and error (400 Bad Request). In the handler function, we store the password field of User data in an encrypted way. 
 
+<img width="1100" alt="Screenshot 2022-04-25 at 4 43 27 PM" src="https://user-images.githubusercontent.com/19653433/165171586-a05371fd-c1aa-426f-b7ea-42cbd7934395.png">
+
+
+
+https://user-images.githubusercontent.com/19653433/165171601-9d51c4b2-697b-4606-9027-e60faa0340f1.mov
+
+
 ## Reviews
 This table handles the list of reviews for all the establishments given by the user
 

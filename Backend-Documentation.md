@@ -16,6 +16,8 @@ It serves as the sub table table for the UFDining parent table justifying the ER
 3. **Implement the GET endpoint to list/get all establishments**
      * The controller writes the response back to the client using c.JSON and returns the JSON message with all the fields that are used as API input response for Frontend. 
 
+<img width="1004" alt="Screenshot 2022-04-20 at 10 52 45 PM" src="https://user-images.githubusercontent.com/19653433/165168597-13a31609-c8cf-49f4-9227-153c52835749.png">
+
 
 https://user-images.githubusercontent.com/19653433/164877977-47b46ddb-123f-4c72-b2fc-184720eafb42.mp4
 
@@ -46,6 +48,40 @@ This table contains the credentials of all the users signed into the system.
 This table handles the list of reviews for all the establishments given by the user
 
 1. The Reviews API endpoints setup follows the same structure as the user in terms of implementation except for a few functionalities. For example: for GET requests, there are two functions. GET request to search reviews with id: Email of the user. This can give more than one object. The second one would be a GET request to search with id: Est_name of the establishment that can result in more than one object in the response as well. 
+
+The Reviews handler also has four functionalities in order to list all reviews, post a review, extract a review for a username and extract a review for an establishment.
+
+1. ##GET request for all the reviews listed for all the establishments and all the users
+
+
+<img width="1092" alt="Screenshot 2022-04-25 at 4 17 55 PM" src="https://user-images.githubusercontent.com/19653433/165168977-d78be535-5641-4c6d-9f70-3f1d00bd4a40.png">
+
+
+https://user-images.githubusercontent.com/19653433/165169007-8d56e564-e9a7-4f3b-b782-9a7480688ed8.mov
+
+2. ##POST request to add a new review for an establishment
+
+<img width="1114" alt="Screenshot 2022-04-25 at 4 18 47 PM" src="https://user-images.githubusercontent.com/19653433/165169076-8a7d9f31-1114-49bd-8128-ce1431f79e5e.png">
+
+
+https://user-images.githubusercontent.com/19653433/165169109-ef51c080-246e-485b-889d-7ab5a378bc1b.mov
+
+
+3. ##GET request to extract a review given the username
+ 
+<img width="1105" alt="Screenshot 2022-04-25 at 4 20 46 PM" src="https://user-images.githubusercontent.com/19653433/165169211-de09be54-4289-4cfd-8ca4-9a4b24f120a0.png">
+
+
+https://user-images.githubusercontent.com/19653433/165169187-2026dcde-8441-440b-b51d-3689d3a0d3c5.mov
+
+4. ##GET request to extract a review for an establishment
+
+<img width="1086" alt="Screenshot 2022-04-25 at 4 19 54 PM" src="https://user-images.githubusercontent.com/19653433/165169286-3658c65e-8d18-4553-8542-0784e87ed4dc.png">
+
+
+
+https://user-images.githubusercontent.com/19653433/165169306-afb13f28-4a59-47cc-87a4-7ca0415d0578.mov
+
 
 ## Application
 

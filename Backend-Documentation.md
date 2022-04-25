@@ -51,6 +51,13 @@ This table contains the credentials of all the users signed into the system.
 3. The Implementation of GET, POST and DELETE endpoints is also similar for all of them except for a few more functionalities in User and Reviews as per the project requirement. 
 3. **Implement the GET endpoint to list/get all Users**
      * The controller writes the response back to the client using c.JSON and returns the JSON message with all the fields that are used as API input response for Frontend. 
+
+<img width="1102" alt="Screenshot 2022-04-25 at 4 39 49 PM" src="https://user-images.githubusercontent.com/19653433/165171140-7468774a-a209-4840-a51b-e25b0cd87bbf.png">
+
+https://user-images.githubusercontent.com/19653433/165171151-f7f6db3e-60d9-42b7-8515-19f6663c9f90.mov
+
+
+
 4. **Implement the POST endpoint to create a User**
      * The controller receives the User request body to create new user data using the 'ShouldBindJSON' method. We pass the pointer &establishment in order to bind the data into the Establishment struct defined in the previous step. It will also validate the response status and error (400 Bad Request). In the handler function, we store the password field of User data in an encrypted way. 
 
